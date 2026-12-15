@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "title": "Batuffoli alla riscossa | Toelettatura ad Azzano San Paolo",
+    "description": "Bagno, tosatura, stripping e cura del pelo ad Azzano San Paolo. Scopri i contenuti di Batuffoli alla riscossa e contatta il salone per un appuntamento."
+  },
+  "brand": {
+    "name": "Batuffoli alla riscossa",
+    "wordmark": [
+      "Batuffoli",
+      "alla riscossa"
+    ],
+    "address": "Piazza F.lli Piacentini 1, 24052 Azzano San Paolo (BG)",
+    "phone": "+393517374933",
+    "phoneLabel": "+39 351 737 4933",
+    "whatsapp": "https://wa.me/393517374933",
+    "instagram": "https://www.instagram.com/batuffoliallariscossa/",
+    "facebook": "https://www.facebook.com/Batuffoliallariscossa/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Batuffoli+alla+riscossa+Piazza+Fratelli+Piacentini+1+Azzano+San+Paolo",
+    "mapEmbed": "https://maps.google.com/maps?q=Piazza%20Fratelli%20Piacentini%201%20Azzano%20San%20Paolo&output=embed"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "#inizio"
+    },
+    {
+      "label": "Servizi",
+      "href": "#servizi"
+    },
+    {
+      "label": "Il pelo, da vicino",
+      "href": "#cura"
+    },
+    {
+      "label": "Dal profilo",
+      "href": "#lavori"
+    },
+    {
+      "label": "Contatti",
+      "href": "#contatti"
+    }
+  ],
+  "hero": {
+    "lines": [
+      "Una cura su misura",
+      "per il tuo batuffolo."
+    ],
+    "text": "Bagno, tosatura e stripping ad Azzano San Paolo.",
+    "action": "Prenota un appuntamento"
+  },
+  "services": {
+    "title": "Per il pelo, per il tuo batuffolo.",
+    "text": "Bagno, tosatura, stripping e ozonoterapia ad Azzano San Paolo.",
+    "items": [
+      {
+        "title": "Tosatura",
+        "text": "La tosatura è tra i servizi indicati dal salone. Chiedi informazioni sul taglio e sul tipo di mantello.",
+        "photo": "6131568"
+      },
+      {
+        "title": "Stripping",
+        "text": "Il profilo mostra lavori di stripping. Guarda i contenuti originali e chiedi quale servizio prenotare.",
+        "photo": "6816841"
+      },
+      {
+        "title": "Bagno e cura del mantello",
+        "text": "Bagnetto, sistemazione del pelo e cura durante la muta: trovi esempi nei lavori pubblicati dal salone.",
+        "photo": "6131165"
+      },
+      {
+        "title": "Ozonoterapia",
+        "text": "Un servizio indicato nella bio ufficiale. Contatta il salone per conoscerne modalità e disponibilità.",
+        "photo": "13085581"
+      }
+    ],
+    "titleDesktop": [
+      "Per il pelo,",
+      "per il tuo",
+      "batuffolo."
+    ],
+    "titleMobile": [
+      "Per il pelo,",
+      "per il tuo batuffolo."
+    ]
+  },
+  "band": {
+    "title": "Il prossimo bagno, in salone.",
+    "text": "Scrivi per confermare servizio, prezzo e disponibilità.",
+    "action": "Contatta il salone"
+  },
+  "feature": {
+    "title": "Il pelo del tuo cane,\nda vicino.",
+    "text": "Dal primo bagnetto allo stripping: i lavori pubblicati raccontano come il salone si prende cura dei suoi batuffoli. Guarda i video originali e parla direttamente con il salone del tuo cane.",
+    "action": "Guarda i lavori",
+    "hint": "Video originali del profilo, pubblicati nel 2026. Le immagini di anteprima sono illustrative."
+  },
+  "products": {
+    "title": "Nel profilo, prodotti\nper il pelo.",
+    "text": "Il salone ha presentato cosmetici professionali Hydra in un post del 19 maggio 2026 e prodotti Yuup! per la cura a casa in un post del 16 novembre 2023. Sono contenuti datati: verifica direttamente uso attuale, disponibilità e prezzi.",
+    "action": "Apri i post originali",
+    "items": [
+      {
+        "code": "DYhIo7rItTy",
+        "title": "Hydra · post del 19 maggio 2026",
+        "photo": "6816850",
+        "type": "photo"
+      },
+      {
+        "code": "Cztp2YgMQ0i",
+        "title": "Yuup! · archivio novembre 2023",
+        "photo": "6816841",
+        "type": "photo"
+      }
+    ],
+    "mobileTitle": "Nel profilo,\nprodotti per\nil pelo."
+  },
+  "gallery": {
+    "title": "Dal profilo, i lavori.",
+    "note": "Anteprime illustrative. Ogni immagine apre un contenuto originale di Batuffoli alla riscossa su Instagram.",
+    "items": [
+      {
+        "code": "DgQboAjN_1S",
+        "title": "Grace, stripping · novembre 2026",
+        "photo": "5832817",
+        "type": "video"
+      },
+      {
+        "code": "DfknfVYtES7",
+        "title": "Brioche · novembre 2026",
+        "photo": "13085581",
+        "type": "video"
+      },
+      {
+        "code": "DZjaIS9M1pQ",
+        "title": "Jack · giugno 2026",
+        "photo": "23542024",
+        "type": "video"
+      },
+      {
+        "code": "DYnLc_XNKyP",
+        "title": "Bossolo · maggio 2026",
+        "photo": "20561500",
+        "type": "video"
+      },
+      {
+        "code": "DXXVgJ5jbDd",
+        "title": "Primo bagnetto · aprile 2026",
+        "photo": "16623470",
+        "type": "video"
+      },
+      {
+        "code": "Dg70LUHDRTx",
+        "title": "Dal profilo · 8 ore fa",
+        "photo": "6816850",
+        "type": "photo"
+      },
+      {
+        "code": "DfaWmFHDVDf",
+        "title": "Dal profilo · 6 novembre",
+        "photo": "19145883",
+        "type": "photo"
+      },
+      {
+        "code": "De1_InliF4l",
+        "title": "Dal profilo · 23 ottobre",
+        "photo": "6131568",
+        "type": "photo"
+      }
+    ]
+  },
+  "facts": {
+    "title": "Prima di prenotare",
+    "items": [
+      {
+        "title": "Come prenotare",
+        "text": "Il contatto pubblicato per gli appuntamenti è +39 351 737 4933. Puoi chiamare o scrivere su WhatsApp.",
+        "tag": "Contatto diretto"
+      },
+      {
+        "title": "Quale servizio scegliere",
+        "text": "Bagno e cura del mantello, tosatura, stripping e ozonoterapia sono indicati nelle fonti del salone. Spiega al salone che cosa cerchi.",
+        "tag": "Servizi"
+      },
+      {
+        "title": "Prezzi e disponibilità",
+        "text": "Chiedi direttamente un prezzo e la disponibilità per il servizio prima di confermare l’appuntamento.",
+        "tag": "Da confermare"
+      },
+      {
+        "title": "Un indirizzo ad Azzano",
+        "text": "Il salone si trova in Piazza F.lli Piacentini 1, ad Azzano San Paolo, in provincia di Bergamo.",
+        "tag": "Dove siamo"
+      },
+      {
+        "title": "I lavori originali",
+        "text": "Qui trovi i collegamenti ai video e ai post pubblicati dal profilo ufficiale batuffoliallariscossa.",
+        "tag": "Instagram"
+      },
+      {
+        "title": "Prodotti e orari",
+        "text": "I prodotti citati nel profilo possono cambiare. Per disponibilità, orari aggiornati e informazioni, contatta il salone.",
+        "tag": "Informazioni aggiornate"
+      }
+    ]
+  },
+  "location": {
+    "title": "Ad Azzano San Paolo.",
+    "text": "Piazza F.lli Piacentini 1 · 24052 Azzano San Paolo (BG)",
+    "mapAction": "Apri le indicazioni",
+    "mapTitle": "Mappa di Piazza F.lli Piacentini 1 ad Azzano San Paolo"
+  },
+  "footer": {
+    "subtitle": "Toelettatura ad Azzano San Paolo",
+    "contactTitle": "Contatti",
+    "hours": "Per orari aggiornati e disponibilità, contatta il salone.",
+    "note": "Anteprima indipendente. Fotografie illustrative da Pexels e composizioni generate con IA: non raffigurano necessariamente il salone, il personale o i suoi clienti. I contenuti originali si aprono tramite Instagram.",
+    "credit": "Batuffoli alla riscossa · proposta di sito",
+    "docs": "Documentazione"
+  },
+  "ui": {
+    "menu": "Menu",
+    "close": "Chiudi",
+    "call": "Chiama",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "illustration": "Immagine illustrativa",
+    "generated": "Composizione illustrativa generata con IA",
+    "play": "Apri video",
+    "post": "Apri post",
+    "previous": "Precedente",
+    "next": "Successivo",
+    "visit": "Apri su Instagram",
+    "top": "Torna in alto",
+    "skip": "Vai al contenuto",
+    "official": "Contenuto dal profilo ufficiale"
+  }
+}

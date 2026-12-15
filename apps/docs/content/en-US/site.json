@@ -1,0 +1,26 @@
+{
+  "title": "Batuffoli alla riscossa \u2014 technical documentation",
+  "description": "Independent T0 static pet-grooming preview. Public source and preview under freela-mgmt; not commissioned or endorsed.",
+  "sections": [
+    {
+      "title": "Architecture and scope",
+      "text": "Next static-export web/docs monorepo. Build-time JSON CMS adapter, CmsPort, ContentFactory and ConfigManager with Zod. Shift keys infra.config.provider=json and infra.cms.provider=json, unknown provider fails. Native React/DOM/CSS interaction; no animation SDK. No backend, forms, checkout, Firebase or live booking. Existing published phone/WhatsApp links only."
+    },
+    {
+      "title": "Reference and visual system",
+      "text": "Measured Kireys service-led composition, including genuine mobile server markup. Colors/fonts from actual pet grooming salon appointments Pro Max query: orange/blue/warm background, Varela Round and Nunito Sans local fonts. Original reference logo/media/reviews/US services are excluded. Source hierarchy governs layout; unsupported nine reviews become six useful factual cards."
+    },
+    {
+      "title": "Media and content",
+      "text": "Licensed Pexels illustrations and independent generated animal cutouts/paw texture. Actual business files remain research-only; five own videos and related exact public posts open through Instagram. Native controls supply video playback under demand. Prices and current primary weekly hours unknown. Hydra2026 and Yuup2023 posts are dated mentions, not a complete or current stock catalogue. Public highlight and WhatsApp catalogue access gaps retained."
+    },
+    {
+      "title": "Accessibility and motion",
+      "text": "Native dialog for mobile menu and official media, keyboard Escape/focus restoration, minimum44px targets, immediate keyboard actions. Source300ms linear75vw left drawer retained for pointer, reduced motion removes transitions. Native video playback and purposeful short modal/press feedback. No speculative scroll storytelling, parallax, 3D/clay shadows or loops copied from generic tool recommendations."
+    },
+    {
+      "title": "Build, publication and checks",
+      "text": "pnpm install --frozen-lockfile; pnpm changelog; pnpm build; node scripts/assemble-pages.mjs. Pages workflow publishes web at repository root and docs under/docs. Required build/export, direct desktop/mobile media/function/motion/fidelity review and published mobile Lighthouse; automated suites,lint,coverage andStorybook remain disabled. Preview noindex; acceptance of user-review WhatsApp is not proof of delivery/read."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "kireys-pet-salon",
+  "referenceCatalogId": "ref-811efd6c7d45",
+  "source_url": "https://www.kireys.org/",
+  "blueprint": "research/reference-engineering/kireys-20261214/blueprint.json",
+  "composition_owner": "reference",
+  "motion_owner": "reference plus documented native-video/accessibility extension",
+  "palette_typography_owner": "actual UI/UX Pro Max query",
+  "usage_count_observed": 0,
+  "reason": "Direct pet-salon service structure fits verified grooming services; K9 equipment ecommerce rejected. US transport/hotel facts not copied.",
+  "adaptations": [
+    "Original US hotel,pet sitting,mobile van,taxi/transport,team,superlatives,prices,hours,reviews and service-area towns are not copied. Four service slots map exactly to primary clipping,stripping,bath/coat care and bio ozonoterapia label without medical claims.",
+    "Nine source testimonial cards become six useful factual information cards; no invented reviewer names,ratings or endorsement. Retain colored card-grid pattern and mobile stacking; less unsupported content means shorter section.",
+    "Eight source customer photos become independent illustrative previews with exact official post/player actions. Five original work videos integrated coherently and actual on-site playback verified later. Raw own files research-only.",
+    "Current primary business hours unknown; footer directs confirmation instead of copying reference schedule. One actual address map replaces US coverage area.",
+    "Original logo/artwork/photos/paw backgrounds are never published; independent licensed/new AI rasters fill slots. Reuse only measured hierarchy and masks.",
+    "Palette and typography belong to actual UIUX query; no new structural/motion recommendations override blueprint.",
+    "Source mobile chooses server markup by user agent; new responsive CSS adapts normally at measured mobile/tablet boundaries, no horizontal overflow.",
+    "Touch targets44px minimum and native dialog Escape/focus containment are explicit accessibility corrections."
+  ]
+}

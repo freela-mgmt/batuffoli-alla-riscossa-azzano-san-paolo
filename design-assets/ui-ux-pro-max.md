@@ -1,0 +1,3 @@
+# UI/UX adoption
+
+One actual query: `pet grooming salon appointments`, original output preserved. Implemented primary#F97316/on#0F172A, secondary#FB923C, accent#2563EB/onwhite, background#FFF7ED, foreground#9A3412, cardwhite, muted#F1F0F0, border#FED7AA. Varela Round400 headings, Nunito Sans300–700 body, locally licensed Latin WOFF2. Tool pattern/claymorphism/storytelling fields are reference_owned: no fabricated scroll chapters, toy shadows or generic grid replace measured Kireys composition. Source logo/artwork not reused. Native on-primary dark text protects contrast over orange; foreground on warm/card backgrounds. Palette tints only derive from these semantic colors.
